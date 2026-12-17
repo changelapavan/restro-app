@@ -2,7 +2,7 @@ import React from "react";
 import { bookingSteps } from "../assets/data";
 import { Star } from "lucide-react";
 import Animated from "./Animated";
-import user from "../assets/user-2.png";
+import user from "../assets/user-2.jpeg";
 
 
 const BookingSteps = () => {

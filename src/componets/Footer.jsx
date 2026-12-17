@@ -2,6 +2,8 @@ import React from "react";
 import { quickLinks, sitemapLinks, socialLinks } from "../assets/data";
 import { Mail, Phone } from "lucide-react";
 import Animated from "./Animated";
+import logo from "../assets/logo.svg";
+
 
 const Footer = () => {
   return (
@@ -9,7 +11,7 @@ const Footer = () => {
 
       <Animated delay={0.2}>
         <div>
-          <img src="src/assets/logo.svg" alt="logo" />
+          <img src={logo} alt="logo" />
           <p className="my-3">
             Serving freshly prepared dishes with authentic <br /> flavors,
             premium ingredients and exceptional <br /> hospitality every day.

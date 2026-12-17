@@ -3,6 +3,8 @@ import { featuresData } from "../assets/data";
 import { div } from "motion/react-client";
 import Animated from "./Animated";
 import { ChefHat, Leaf, Heart } from "lucide-react";
+import chef from "../assets/chef.png";
+
 
 const iconMap = { ChefHat, Leaf, Heart };
 
@@ -49,7 +51,7 @@ const Features = () => {
         <Animated x={50} y={0}>
           <div>
             <img
-              src="src/assets/chef.png"
+              src={chef}
               alt="chef"
               className="h-90 w-90 md:h-100 md:w-100 rounded-2xl mx-auto"
             />

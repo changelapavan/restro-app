@@ -2,16 +2,18 @@ import React from "react";
 import Animated from "./Animated";
 import { img } from "motion/react-client";
 import { Star } from "lucide-react";
-import user1 from "../assets/user-1.jpeg";
-import user2 from "../assets/user-2.jpeg";
-import user3 from "../assets/user-3.jpeg";
-import user4 from "../assets/user-4.jpeg";
+import user1 from "/src/assets/user-1.jpeg";
+import user2 from "/src/assets/user-2.jpeg";
+import user3 from "/src/assets/user-3.jpeg";
+import user4 from "/src/assets/user-4.jpeg";
 
 
 const avatar = [user1, user2, user3, user4,]
+console.log(user1)
 
 const HeroSection = () => {
   return (
+
     <>
       <div className="bg-[url(assets/heroBanner.png)] w-full  min-h-screen bg-cover bg-center">
 
