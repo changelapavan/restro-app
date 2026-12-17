@@ -19,49 +19,49 @@ export const statsData = [
 export const dishes = [
     {
         id: "01",
-        img: "/assets/dish1.png",
+        img: "src/assets/dish1.png",
         title: "Grilled Chicken Alfredo",
         price: "$24"
     },
     {
         id: "02",
-        img: "/assets/dish2.png",
+        img: "src/assets/dish2.png",
         title: "Mushroom Risotto",
         price: "$22"
     },
     {
         id: "03",
-        img: "/assets/dish3.png",
+        img: "src/assets/dish3.png",
         title: "Caprese Salad",
         price: "$16"
     },
     {
         id: "04",
-        img: "/assets/dish4.png",
+        img: "src/assets/dish4.png",
         title: "Spaghetti & Meatballs",
         price: "$23"
     },
     {
         id: "05",
-        img: "/assets/dish5.png",
+        img: "src/assets/dish5.png",
         title: "Caesar Salad",
         price: "$15"
     },
     {
         id: "06",
-        img: "/assets/dish6.png",
+        img: "src/assets/dish6.png",
         title: "Grilled Atlantic Salmon",
         price: "$29"
     },
     {
         id: "07",
-        img: "/assets/dish7.png",
+        img: "src/assets/dish7.png",
         title: "Grilled Ribeye Steak",
         price: "$39"
     },
     {
         id: "08",
-        img: "/assets/dish8.png",
+        img: "src/assets/dish8.png",
         title: "Seafood Linguine",
         price: "$29"
     }
@@ -69,16 +69,19 @@ export const dishes = [
 
 export const featuresData = [
     {
+        id:1,
         icon: "ChefHat",
         title: "Chef-Crafted Dishes",
         description: "Every dish is prepared by expert chefs using authentic recipes and premium ingredients."
     },
     {
+         id:2,
         icon: "Leaf",
         title: "Farm Fresh Ingredients",
         description: "We source fresh, seasonal ingredients daily to deliver exceptional flavor and quality in every meal."
     },
     {
+        id :3,
         icon: "Heart",
         title: "Warm Hospitality",
         description: "Enjoy attentive service and a welcoming atmosphere that makes every visit comfortable and memorable."
@@ -87,16 +90,19 @@ export const featuresData = [
 
 export const bookingSteps = [
     {
+        id:1,
         number: "(01)",
         title: "Choose your date & time",
         description: "Select your preferred date, time, and party size to begin your reservation in just a few seconds."
     },
     {
+        id:2,
         number: "(02)",
         title: "Enter your details",
         description: "Provide your name, contact information and any special requests so we can prepare for your visit."
     },
     {
+        id:3,
         number: "(03)",
         title: "Confirm your booking",
         description: "Review your reservation details and receive instant confirmation for a seamless dining experience."
@@ -167,22 +173,27 @@ export const testimonials = [
 
 export const faqs = [
     {
+        id:1,
         question: "Do you offer vegetarian and vegan options?",
         answer: "Yes, we have a dedicated selection of flavorful vegetarian and vegan options prepared with fresh ingredients. Look for the tags on our menu or ask your server."
     },
     {
+        id:2,
         question: "Can I reserve a table online?",
         answer: "Yes! You can reserve your table online directly through our website by selecting your date, time and party size to receive instant confirmation."
     },
     {
+        id:3,
         question: "Do you offer takeaway and delivery?",
         answer: "Absolutely. We offer takeaway for easy pickup, as well as delivery through our online platform partners. Select 'Order Online' to begin."
     },
     {
+        id:4,
         question: "Are your ingredients fresh and locally sourced?",
         answer: "Yes, we partner with local farms and trusted organic suppliers daily to secure the freshest, highest quality seasonal ingredients for all our dishes."
     },
     {
+        id:5,
         question: "Do you host private events or celebrations?",
         answer: "Yes, we host private parties, anniversaries, corporate events and large gatherings. Please contact our team via phone or email to discuss details."
     }

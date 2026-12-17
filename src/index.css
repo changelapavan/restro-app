@@ -16,3 +16,7 @@
     @apply px-6 md:px-12 lg:px-24 xl:px-40;
 }
 
+html{
+    scroll-behavior: smooth;
+}
+
