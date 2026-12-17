@@ -2,6 +2,8 @@ import React from "react";
 import { bookingSteps } from "../assets/data";
 import { Star } from "lucide-react";
 import Animated from "./Animated";
+import user from "../assets/user-2.png";
+
 
 const BookingSteps = () => {
   return (
@@ -35,7 +37,7 @@ const BookingSteps = () => {
         <Animated delay={0.2}>
           <div className="flex justify-center items-center gap-3">
             <img
-              src={"src/assets/user-2.jpeg"}
+              src={user}
               key={"user-2"}
               alt="guest"
               className="w-10 h-10 rounded-3xl"

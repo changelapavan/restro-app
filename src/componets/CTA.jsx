@@ -1,4 +1,8 @@
 import React from "react";
+import dish1 from "../assets/dish1.png";
+import dish2 from "../assets/dish2.png";
+import dish3 from "../assets/dish3.png";
+import dish4 from "../assets/dish4.png";
 import Animated from "./Animated";
 
 const CTA = () => {
@@ -8,8 +12,8 @@ const CTA = () => {
     <div className="bg-orange-500 w-full h-115 text-white px-4 lg:px-48">
         <Animated>
       <div className="flex w-full justify-between p-3">
-        <img src="src/assets/dish1.png" alt="dish-1" className={imageClass} />
-        <img src="src/assets/dish2.png" alt="dish-2" className={imageClass} />
+        <img src={dish1} alt="dish-1" className={imageClass} />
+        <img src={dish2} alt="dish-2" className={imageClass} />
       </div>
         </Animated>
 
@@ -39,8 +43,8 @@ const CTA = () => {
 
       <Animated>
       <div className="flex w-full justify-between p-3 lg:justify-around md:-mt-15 lg:gap-x-80 lg:-mt-25">
-        <img src="src/assets/dish3.png" alt="dish-3" className={imageClass} />
-        <img src="src/assets/dish4.png" alt="dish-4" className={imageClass} />
+        <img src={dish3} alt="dish-3" className={imageClass} />
+        <img src={dish4} alt="dish-4" className={imageClass} />
       </div>
       </Animated>
 

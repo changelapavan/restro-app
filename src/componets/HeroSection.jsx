@@ -2,7 +2,13 @@ import React from "react";
 import Animated from "./Animated";
 import { img } from "motion/react-client";
 import { Star } from "lucide-react";
-const avatar = ['src/assets/user-1.jpeg','src/assets/user-2.jpeg','src/assets/user-3.jpeg','src/assets/user-4.jpeg',]
+import user1 from "../assets/user-1.jpeg";
+import user2 from "../assets/user-2.jpeg";
+import user3 from "../assets/user-3.jpeg";
+import user4 from "../assets/user-4.jpeg";
+
+
+const avatar = [user1, user2, user3, user4,]
 
 const HeroSection = () => {
   return (

@@ -1,6 +1,5 @@
 import React from "react";
 import { dishes } from "../assets/data";
-import { div } from "motion/react-client";
 import Animated from "./Animated";
 
 const Dish = () => {
