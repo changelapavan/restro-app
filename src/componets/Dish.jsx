@@ -1,5 +1,5 @@
 import React from "react";
-import { dishes } from "../assets/data";
+import {dishes} from "/src/assets/data";
 import Animated from "./Animated";
 
 const Dish = () => {
@@ -24,7 +24,7 @@ const Dish = () => {
               <img
                 src={dish.img}
                 alt="dish"
-                className="w-30 h-30 mx-auto transform transition-transform duration-700 hover:rotate-360"
+                className="w-30 h-30 mx-auto hover:scale-125 transform-transition duration-300"
               />
               <p className="my-3">{dish.title}</p>
               <p>{dish.price}</p>

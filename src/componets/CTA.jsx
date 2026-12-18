@@ -7,7 +7,7 @@ import Animated from "./Animated";
 
 const CTA = () => {
   const imageClass =
-    "w-25 h-25 md:w-30 md:h-30 lg:w-35 lg:h-35 hover:scale-110";
+    "w-25 h-25 md:w-30 md:h-30 lg:w-35 lg:h-35 hover:scale-110 transform-transion duration-300";
   return (
     <div className="bg-orange-500 w-full h-115 text-white px-4 lg:px-48">
         <Animated>
@@ -34,7 +34,7 @@ const CTA = () => {
         <Animated delay={0.2}>
         <a
           href="#booking-process"
-          className="bg-white text-black hover:bg-slate-300 p-3 rounded-2xl inline-block my-2 md:text-lg"
+          className="bg-white text-black hover:bg-slate-300 transform-transion duration-300 p-3 rounded-2xl inline-block my-2 md:text-lg"
         >
           Book your Table
         </a>
