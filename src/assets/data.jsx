@@ -20,14 +20,14 @@ export const dishes = [
     {
         id: "01",
         img: "/src/assets/dish1.png",
-        title: "Grilled Chicken Alfredo",
-        price: "$24"
+        title: "Creamy Veg Penne Pasta",
+        price: "$18"
     },
     {
         id: "02",
         img: "/src/assets/dish2.png",
         title: "Mushroom Risotto",
-        price: "$22"
+        price: "$20"
     },
     {
         id: "03",
@@ -38,32 +38,32 @@ export const dishes = [
     {
         id: "04",
         img: "/src/assets/dish4.png",
-        title: "Spaghetti & Meatballs",
-        price: "$23"
+        title: "Vegetable Lasagna",
+        price: "$22"
     },
     {
         id: "05",
         img: "/src/assets/dish5.png",
-        title: "Caesar Salad",
-        price: "$15"
+        title: "Vegetarian Caesar Salad",
+        price: "$14"
     },
     {
         id: "06",
         img: "/src/assets/dish6.png",
-        title: "Grilled Atlantic Salmon",
-        price: "$29"
+        title: "Grilled Seasonal Vegetables",
+        price: "$19"
     },
     {
         id: "07",
         img: "/src/assets/dish7.png",
-        title: "Grilled Ribeye Steak",
-        price: "$39"
+        title: "Paneer Tikka",
+        price: "$21"
     },
     {
         id: "08",
         img: "/src/assets/dish8.png",
-        title: "Seafood Linguine",
-        price: "$29"
+        title: "Veg Fried Rice",
+        price: "$17"
     }
 ];
 
