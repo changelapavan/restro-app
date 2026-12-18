@@ -19,7 +19,7 @@ export const statsData = [
 export const dishes = [
     {
         id: "01",
-        img: "/src/assets/dish1.png",
+        img: 'src/assets/dish1.png',
         title: "Creamy Veg Penne Pasta",
         price: "$18"
     },

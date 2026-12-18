@@ -1,5 +1,5 @@
 import React from "react";
-import {dishes} from "/src/assets/data";
+import {dishes} from "/src/assets/data.jsx";
 import Animated from "./Animated";
 
 const Dish = () => {
