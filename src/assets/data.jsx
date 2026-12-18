@@ -1,3 +1,11 @@
+import dish1 from '/src/assets/dish1.png'
+import dish2 from '/src/assets/dish2.png'
+import dish3 from '/src/assets/dish3.png'
+import dish4 from '/src/assets/dish4.png'
+import dish5 from '/src/assets/dish5.png'
+import dish6 from '/src/assets/dish6.png'
+import dish7 from '/src/assets/dish7.png'
+import dish8 from '/src/assets/dish8.png'
 export const statsData = [
     {
         number: "01",
@@ -19,49 +27,49 @@ export const statsData = [
 export const dishes = [
     {
         id: "01",
-        img: 'src/assets/dish1.png',
+        img: dish1,
         title: "Creamy Veg Penne Pasta",
         price: "$18"
     },
     {
         id: "02",
-        img: "/src/assets/dish2.png",
+        img: dish2,
         title: "Mushroom Risotto",
         price: "$20"
     },
     {
         id: "03",
-        img: "/src/assets/dish3.png",
+        img: dish3,
         title: "Caprese Salad",
         price: "$16"
     },
     {
         id: "04",
-        img: "/src/assets/dish4.png",
+        img: dish4,
         title: "Vegetable Lasagna",
         price: "$22"
     },
     {
         id: "05",
-        img: "/src/assets/dish5.png",
+        img: dish5,
         title: "Vegetarian Caesar Salad",
         price: "$14"
     },
     {
         id: "06",
-        img: "/src/assets/dish6.png",
+        img: dish6,
         title: "Grilled Seasonal Vegetables",
         price: "$19"
     },
     {
         id: "07",
-        img: "/src/assets/dish7.png",
+        img: dish7,
         title: "Paneer Tikka",
         price: "$21"
     },
     {
         id: "08",
-        img: "/src/assets/dish8.png",
+        img: dish8,
         title: "Veg Fried Rice",
         price: "$17"
     }
