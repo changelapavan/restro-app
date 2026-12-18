@@ -9,7 +9,7 @@ const CTA = () => {
   const imageClass =
     "w-25 h-25 md:w-30 md:h-30 lg:w-35 lg:h-35 hover:scale-110 transform-transion duration-300";
   return (
-    <div className="bg-orange-500 w-full h-115 text-white px-4 lg:px-48">
+    <div className="bg-white-500 w-full h-115 px-4 lg:px-48">
         <Animated>
       <div className="flex w-full justify-between p-3">
         <img src={dish1} alt="dish-1" className={imageClass} />
@@ -19,7 +19,7 @@ const CTA = () => {
 
       <div className="text-center lg:-mb-20">
         <Animated>
-        <h2 className="font-semibold text-2xl md:text-4xl">
+        <h2 className="font-semibold text-2xl md:text-4xl text-orange-500">
           Every Meal Is Made <br /> To Be Remembered
         </h2>
         </Animated>
@@ -34,7 +34,7 @@ const CTA = () => {
         <Animated delay={0.2}>
         <a
           href="#booking-process"
-          className="bg-white text-black hover:bg-slate-300 transform-transion duration-300 p-3 rounded-2xl inline-block my-2 md:text-lg"
+          className="bg-orange-500 text-white hover:bg-orange-600 transform-transion duration-300 p-3 rounded-2xl inline-block my-2 md:text-lg"
         >
           Book your Table
         </a>
