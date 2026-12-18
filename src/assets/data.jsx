@@ -19,49 +19,49 @@ export const statsData = [
 export const dishes = [
     {
         id: "01",
-        img: "src/assets/dish1.png",
+        img: "/src/assets/dish1.png",
         title: "Grilled Chicken Alfredo",
         price: "$24"
     },
     {
         id: "02",
-        img: "src/assets/dish2.png",
+        img: "/src/assets/dish2.png",
         title: "Mushroom Risotto",
         price: "$22"
     },
     {
         id: "03",
-        img: "src/assets/dish3.png",
+        img: "/src/assets/dish3.png",
         title: "Caprese Salad",
         price: "$16"
     },
     {
         id: "04",
-        img: "src/assets/dish4.png",
+        img: "/src/assets/dish4.png",
         title: "Spaghetti & Meatballs",
         price: "$23"
     },
     {
         id: "05",
-        img: "src/assets/dish5.png",
+        img: "/src/assets/dish5.png",
         title: "Caesar Salad",
         price: "$15"
     },
     {
         id: "06",
-        img: "src/assets/dish6.png",
+        img: "/src/assets/dish6.png",
         title: "Grilled Atlantic Salmon",
         price: "$29"
     },
     {
         id: "07",
-        img: "src/assets/dish7.png",
+        img: "/src/assets/dish7.png",
         title: "Grilled Ribeye Steak",
         price: "$39"
     },
     {
         id: "08",
-        img: "src/assets/dish8.png",
+        img: "/src/assets/dish8.png",
         title: "Seafood Linguine",
         price: "$29"
     }
